@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta property="og:title" content="Restaurant Belgrade">
+<meta property="og:description" content="Authentic dining experience in the heart of Belgrade">
+<meta property="og:image" content="https://restaurant.your-name.dev/preview.jpg">
+<meta property="og:url" content="https://restaurant.your-name.dev">
+<meta property="og:type" content="restaurant">
+<meta property="og:locale" content="sr_RS">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Restaurant Belgrade">
+<meta name="twitter:description" content="Authentic dining experience in the heart of Belgrade">
+  <title>KRAVIN — Restaurace | Náměstí Míru, Prague</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Cinzel:wght@400;500;600&family=Raleway:wght@300;400;500;600&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Cinzel:wght@400;500;600&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet"></noscript>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-k-dark text-k-oak font-body overflow-x-hidden">
+
+  <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+       NAVIGATION
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 border-b border-transparent px-[5%] py-4">
+    <div class="max-w-[1280px] mx-auto flex items-center justify-between">
+
+      <!-- Logo -->
+      <a href="#home" class="flex items-center shrink-0" aria-label="KRAVIN — Home">
+        <img src="assets/images/kravin-logo.svg" alt="KRAVIN" class="h-8 md:h-9 w-auto" style="filter:brightness(0.95);">
+      </a>
+
+      <!-- Nav Links -->
+      <nav class="hidden md:flex items-center gap-6 lg:gap-8">
+        <a href="#story"        class="nav-link font-caps text-[0.62rem] tracking-widest2 uppercase text-k-muted hover:text-k-oak transition-colors duration-300 focus-visible:outline-none focus-visible:text-k-amber relative after:absolute after:bottom-[-3px] after:left-0 after:w-0 after:h-px after:bg-gold hover:after:w-full after:transition-all after:duration-300" data-i18n="nav_story">Our Story</a>
+        <a href="#bar"          class="nav-link font-caps text-[0.62rem] tracking-widest2 uppercase text-k-muted hover:text-k-oak transition-colors duration-300 focus-visible:outline-none focus-visible:text-k-amber relative after:absolute after:bottom-[-3px] after:left-0 after:w-0 after:h-px after:bg-gold hover:after:w-full after:transition-all after:duration-300" data-i18n="nav_bar">The Bar</a>
+        <a href="#menu"         class="nav-link font-caps text-[0.62rem] tracking-widest2 uppercase text-k-muted hover:text-k-oak transition-colors duration-300 focus-visible:outline-none focus-visible:text-k-amber relative after:absolute after:bottom-[-3px] after:left-0 after:w-0 after:h-px after:bg-gold hover:after:w-full after:transition-all after:duration-300" data-i18n="nav_menu">Menu</a>
+        <a href="#gallery"      class="nav-link font-caps text-[0.62rem] tracking-widest2 uppercase text-k-muted hover:text-k-oak transition-colors duration-300 focus-visible:outline-none focus-visible:text-k-amber relative after:absolute after:bottom-[-3px] after:left-0 after:h-px after:w-0 after:bg-gold hover:after:w-full after:transition-all after:duration-300" data-i18n="nav_gallery">Gallery</a>
+        <a href="#reservations" class="nav-link font-caps text-[0.62rem] tracking-widest2 uppercase text-k-muted hover:text-k-oak transition-colors duration-300 focus-visible:outline-none focus-visible:text-k-amber relative after:absolute after:bottom-[-3px] after:left-0 after:w-0 after:h-px after:bg-gold hover:after:w-full after:transition-all after:duration-300" data-i18n="nav_reserve_short">Reserve</a>
+      </nav>
+
+      <!-- Right: Lang + CTA -->
+      <div class="hidden md:flex items-center gap-3">
+        <!-- Language switcher -->
+        <div class="flex items-center border border-k-amber/12 divide-x divide-k-amber/12">
+          <button class="lang-btn active" id="lang-en" data-lang="en" onclick="setLang('en')">EN</button>
+          <button class="lang-btn"        id="lang-cs" data-lang="cs" onclick="setLang('cs')">CS</button>
+        </div>
+        <!-- Reserve CTA -->
+        <a href="#reservations"
+           class="font-caps text-[0.62rem] tracking-widest2 uppercase text-k-amber border border-k-amber/40 px-5 py-2.5
+                  hover:bg-k-amber/10 hover:border-k-amber hover:text-k-al
+                  active:scale-95
+                  focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-k-amber
+                  transition-colors duration-300"
+           data-i18n="nav_reserve">Reserve a Table</a>
+      </div>
+
+      <!-- Mobile menu toggle -->
+      <button id="mobile-menu-btn" type="button"
+              class="md:hidden flex flex-col justify-center items-center gap-[5px] w-11 h-11 -mr-2 relative z-[70]
+                     focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-k-amber"
+              aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"
+              onclick="toggleMobileMenu()">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+       MOBILE MENU PANEL
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+  <div id="mobile-menu" class="mobile-menu md:hidden" aria-hidden="true">
+    <nav class="flex flex-col items-center gap-2">
+      <a href="#story"        class="mobile-nav-link" data-i18n="nav_story"        onclick="closeMobileMenu()">Our Story</a>
+      <a href="#bar"          class="mobile-nav-link" data-i18n="nav_bar"          onclick="closeMobileMenu()">The Bar</a>
+      <a href="#menu"         class="mobile-nav-link" data-i18n="nav_menu"         onclick="closeMobileMenu()">Menu</a>
+      <a href="#gallery"      class="mobile-nav-link" data-i18n="nav_gallery"      onclick="closeMobileMenu()">Gallery</a>
+      <a href="#reservations" class="mobile-nav-link" data-i18n="nav_reserve_short" onclick="closeMobileMenu()">Reserve</a>
+    </nav>
+
+    <div class="flex items-center border border-k-amber/20 divide-x divide-k-amber/20 mt-6">
+      <button class="lang-btn lang-btn-mobile active" data-lang="en" onclick="setLang('en')">EN</button>
+      <button class="lang-btn lang-btn-mobile"         data-lang="cs" onclick="setLang('cs')">CS</button>
+    </div>
+
+    <a href="#reservations" onclick="closeMobileMenu()"
+       class="font-caps text-[0.7rem] tracking-widest2 uppercase px-8 py-4 bg-gold text-k-dark font-semibold
+              hover:bg-gold-h active:scale-95 transition-[filter,box-shadow,transform] duration-300 mt-4"
+       data-i18n="nav_reserve">Reserve a Table</a>
+  </div>
+
+  <main>
+  <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+       HERO
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+  <section id="home" class="relative h-screen min-h-[520px] flex flex-col items-center justify-center text-center overflow-hidden py-16">
+
+    <!-- Background layers -->
+    <div class="hero-bg absolute inset-0 bg-cover bg-center"
+         style="background-image: linear-gradient(rgba(16,10,6,0.68) 0%, rgba(16,10,6,0.52) 45%, rgba(16,10,6,0.88) 100%),
+                url('assets/images/hero-bg.webp')">
+    </div>
+    <!-- Warm radial glow -->
+    <div class="hero-glow absolute inset-0 bg-dark-r pointer-events-none"></div>
+
+    <!-- Content -->
+    <div class="relative z-10 flex flex-col items-center px-5">
+
+      <h1 class="sr-only">KRAVIN Restaurant — Vinohrady, Prague</h1>
+
+      <!-- Logo -->
+      <img src="assets/images/kravin-logo.svg" alt="KRAVIN Restaurant"
+           class="anim-fadein-0 w-[min(360px,58vw)] h-auto mb-8"
+           style="filter: drop-shadow(0 0 28px rgba(200,146,42,0.22));">
+
+      <!-- Ornamental rule -->
+      <div class="anim-fadein-1 flex items-center gap-4 mb-5">
+        <span class="w-16 h-0.5 bg-gold opacity-80"></span>
+        <span class="w-2 h-2 bg-k-amber rotate-45 shadow-amber-sm"></span>
+        <span class="w-16 h-0.5 bg-gold opacity-80"></span>
+      </div>
+
+      <!-- Tagline -->
+      <p class="anim-fadein-2 font-display italic font-light text-k-oak/90 tracking-wide mb-10"
+         style="font-size: clamp(1.05rem, 2vw, 1.35rem);">
+        Warm Up After the Náměstí Míru Christmas Markets
+      </p>
+
+      <!-- CTAs -->
+      <div class="anim-fadein-3 flex flex-wrap items-center justify-center gap-4">
+        <a href="#reservations"
+           class="font-caps text-[0.7rem] tracking-widest2 uppercase px-8 py-4 bg-gold text-k-dark font-semibold
+                  hover:bg-gold-h hover:shadow-amber-md
+                  active:scale-95
+                  focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-k-amber
+                  transition-[filter,box-shadow,transform] duration-300 ease-smooth">
+          Find Your Corner
+        </a>
+        <a href="#menu"
+           class="font-caps text-[0.7rem] tracking-widest2 uppercase px-8 py-4
+                  border border-k-oak/30 text-k-oak bg-transparent
+                  hover:border-k-amber hover:text-k-al hover:bg-k-amber/8
+                  active:scale-95
+                  focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-k-amber
+                  transition-[border-color,color,background,transform] duration-300 ease-smooth">
+          Explore the Taps
+        </a>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-bar absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center">
+      <span class="font-caps text-[0.58rem] tracking-widest2 uppercase text-k-muted">Scroll</span>
+    </div>
+  </section>
+
+
+  
+
+  <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+       OUR STORY
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+  <section id="story" class="py-24 px-[5%]">
+    <div class="max-w-[1280px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+
+      <!-- Image -->
+      <div class="reveal bracket-card relative">
+        <img src="assets/images/interior.webp" width="800" height="533" loading="lazy"
+             alt="Kravin Interior"
+             class="w-full aspect-[4/5] object-cover"
+             style="filter: brightness(0.82) contrast(1.1) sepia(0.1);">
+        <!-- Gradient overlay -->
+        <div class="absolute inset-0 bg-gradient-to-t from-k-dark/40 via-transparent to-transparent pointer-events-none"></div>
+      </div>
+
+      <!-- Text -->
+      <div>
+        <span class="reveal font-caps text-[0.6rem] tracking-widest2 uppercase text-k-amber block mb-3">Our Story</span>
+        <h2 class="reveal d1 font-display font-semibold text-k-oak mb-2 leading-none" style="font-size: clamp(2.2rem,4vw,3.4rem); letter-spacing:-0.03em;">
+          Where Vinohrady<br><em class="gold-text not-italic">comes to unwind</em>
+        </h2>
+        <p class="reveal d2 font-display italic font-light text-k-al leading-snug mb-8" style="font-size: clamp(1.5rem,2.5vw,2rem);">
+          "Good food deserves unhurried company."
+        </p>
+        <p class="reveal d2 text-k-muted font-light leading-[1.8] mb-5 text-[0.97rem]">
+          Tucked beside the Náměstí Míru square, Restaurace Kravín has been the neighbourhood's living room since it opened. The exposed brick, the amber glow from behind the bar, the sound of a perfectly poured Pilsner — it all adds up to a place you don't want to leave.
+        </p>
+        <p class="reveal d3 text-k-muted font-light leading-[1.8] mb-10 text-[0.97rem]">
+          We source from Czech farms and update the kitchen daily. Whether you're stopping in for a quick pint after the tram or settling in for a long, unhurried dinner, our team will take care of you.
+        </p>
+        <a href="#menu"
+           class="reveal d3 inline-block font-caps text-[0.65rem] tracking-widest2 uppercase px-7 py-3.5
+                  border border-k-oak/30 text-k-oak
+                  hover:border-k-amber hover:text-k-al hover:bg-k-amber/8
+                  active:scale-95
+                  focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-k-amber
+                  transition-[border-color,color,background,transform] duration-300 ease-smooth">
+          View Today's Menu
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Divider -->
+  <div class="py-1 px-[5%]">
+    <div class="divider-ornament">
+      <span class="text-k-amber text-sm">◆</span>
+    </div>
+  </div>
+
+
+  <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+       THE BAR RADAR
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+  <section id="bar" class="py-24 px-[5%] relative"
+           style="background: linear-gradient(rgba(16,10,6,0.82), rgba(16,10,6,0.92)),
+                  url('assets/images/story-bg.webp') center/cover fixed;">
+
+    <div class="max-w-[1280px] mx-auto">
+      <!-- Heading -->
+      <div class="text-center mb-14">
+        <span class="reveal font-caps text-[0.6rem] tracking-widest2 uppercase text-k-amber block mb-3">Know Before You Go</span>
+        <h2 class="reveal d1 font-display font-semibold text-k-oak leading-none" style="font-size: clamp(2.2rem,4vw,3.2rem); letter-spacing:-0.03em;">
+          The Bar <em class="gold-text not-italic">Radar</em>
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-[1fr_1.4fr] gap-8">
+
+        <!-- Quick Facts Card -->
+        <div class="reveal bracket-card inner-frame relative bg-k-choc border border-k-amber/12 p-6 sm:p-8 md:p-10 shadow-card">
+          <h3 class="font-caps text-[0.6rem] tracking-widest2 uppercase text-k-amber mb-6 pb-4 border-b border-k-amber/10">Quick Facts</h3>
+
+          <div class="space-y-5">
+            <div class="flex gap-4 items-start">
+              <span class="text-xl mt-0.5">🕒</span>
+              <div>
+                <strong class="font-caps text-[0.58rem] tracking-wider uppercase text-k-amber block mb-1">Hours</strong>
+                <span class="text-k-muted text-sm font-light">Open daily · 11:00 AM – 1:00 AM</span>
+              </div>
+            </div>
+            <div class="flex gap-4 items-start">
+              <span class="text-xl mt-0.5">📍</span>
+              <div>
+                <strong class="font-caps text-[0.58rem] tracking-wider uppercase text-k-amber block mb-1">Location</strong>
+                <span class="text-k-muted text-sm font-light">Vinohradská 1, Praha 2 — Vinohrady</span>
+              </div>
+            </div>
+            <div class="flex gap-4 items-start">
+              <span class="text-xl mt-0.5">🚇</span>
+              <div>
+                <strong class="font-caps text-[0.58rem] tracking-wider uppercase text-k-amber block mb-1">Transport</strong>
+                <span class="text-k-muted text-sm font-light">Metro A: Náměstí Míru (2 min walk)</span>
+              </div>
+            </div>
+            <div class="flex gap-4 items-start">
+              <span class="text-xl mt-0.5">⏳</span>
+              <div>
+                <strong class="font-caps text-[0.58rem] tracking-wider uppercase text-k-amber block mb-1">Visit Length</strong>
+                <span class="text-k-muted text-sm font-light">45 min quick pint — 3.5 hr feast</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Barmeter + Voucher -->
+        <div class="reveal d1 space-y-5">
+
+          <!-- Barmeter -->
+          <div class="inner-frame relative bg-k-choc border border-k-amber/12 px-5 sm:px-8 pt-6 sm:pt-8 pb-8 sm:pb-10 shadow-card">
+            <p class="font-caps text-[0.58rem] tracking-widest2 uppercase text-k-amber mb-5">Current Atmosphere — by Day</p>
+            <div class="flex items-end gap-2.5 h-28 border-b border-k-bronze/50 pb-2 mb-6">
+              <div class="bar flex-1 rounded-t-sm relative" style="height:30%; background:rgba(200,146,42,0.38)"><span class="absolute -bottom-6 left-1/2 -translate-x-1/2 font-caps text-[0.52rem] text-k-dim">Mon</span></div>
+              <div class="bar flex-1 rounded-t-sm relative" style="height:42%; background:rgba(200,146,42,0.38)"><span class="absolute -bottom-6 left-1/2 -translate-x-1/2 font-caps text-[0.52rem] text-k-dim">Tue</span></div>
+              <div class="bar flex-1 rounded-t-sm relative" style="height:55%; background:rgba(200,146,42,0.45)"><span class="absolute -bottom-6 left-1/2 -translate-x-1/2 font-caps text-[0.52rem] text-k-dim">Wed</span></div>
+              <div class="bar flex-1 rounded-t-sm relative" style="height:78%; background:rgba(200,146,42,0.58)"><span class="absolute -bottom-6 left-1/2 -translate-x-1/2 font-caps text-[0.52rem] text-k-dim">Thu</span></div>
+              <div class="bar flex-1 rounded-t-sm relative" style="height:100%; background: linear-gradient(to top, #E5AD3C, #C8922A); box-shadow: 0 0 14px rgba(200,146,42,0.4);"><span class="absolute -bottom-6 left-1/2 -translate-x-1/2 font-caps text-[0.52rem] text-k-amber">Fri</span></div>
+              <div class="bar flex-1 rounded-t-sm relative" style="height:90%; background:rgba(200,146,42,0.62)"><span class="absolute -bottom-6 left-1/2 -translate-x-1/2 font-caps text-[0.52rem] text-k-dim">Sat</span></div>
+              <div class="bar flex-1 rounded-t-sm relative" style="height:38%; background:rgba(200,146,42,0.38)"><span class="absolute -bottom-6 left-1/2 -translate-x-1/2 font-caps text-[0.52rem] text-k-dim">Sun</span></div>
+            </div>
+          </div>
+
+          <!-- Gift Voucher -->
+          <div class="bg-k-choc border border-k-amber/12 p-6 flex gap-5 items-start">
+            <span class="text-3xl flex-shrink-0">🎁</span>
+            <div class="w-full">
+              <h4 class="font-display text-lg text-k-al mb-1" data-i18n="voucher_title">Gift Vouchers</h4>
+              <p class="text-k-muted text-sm font-light leading-[1.7] mb-3" data-i18n="voucher_desc">Treat someone to a great evening at Kravín — food, drinks & atmosphere included.</p>
+              <div class="flex gap-2 flex-wrap mb-4">
+                <button onclick="openVoucher(500)"  class="font-caps text-[0.6rem] tracking-wider px-3 py-1.5 border border-k-bronze/40 text-k-amber hover:bg-k-amber hover:text-k-dark hover:border-transparent transition-all duration-200 active:scale-95">500 Kč</button>
+                <button onclick="openVoucher(1000)" class="font-caps text-[0.6rem] tracking-wider px-3 py-1.5 border border-k-bronze/40 text-k-amber hover:bg-k-amber hover:text-k-dark hover:border-transparent transition-all duration-200 active:scale-95">1 000 Kč</button>
+                <button onclick="openVoucher(2000)" class="font-caps text-[0.6rem] tracking-wider px-3 py-1.5 border border-k-bronze/40 text-k-amber hover:bg-k-amber hover:text-k-dark hover:border-transparent transition-all duration-200 active:scale-95">2 000 Kč</button>
+              </div>
+              <div class="flex flex-wrap items-center gap-3">
+                <button onclick="openVoucher(0)"
+                        class="font-caps text-[0.6rem] tracking-widest2 uppercase px-5 py-2.5
+                               border border-k-oak/25 text-k-oak
+                               hover:border-k-amber hover:text-k-al hover:bg-k-amber/8
+                               active:scale-95
+                               focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-k-amber
+                               transition-[border-color,color,background,transform] duration-300"
+                        data-i18n="voucher_cta">Buy a Voucher</button>
+                <span class="flex items-center gap-1.5 text-k-dim text-xs font-light">
+                  <svg width="13" height="13" viewBox="0 0 13 13" fill="none"><path d="M6.5 1.5a5 5 0 100 10 5 5 0 000-10zM6.5 4v3l2 1.2" stroke="#8B5E1A" stroke-width="1.2" stroke-linecap="round"/></svg>
+                  GoPay · Comgate
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Divider -->
+  <div class="py-1 px-[5%]">
+    <div class="divider-ornament"><span class="text-k-amber text-sm">◆</span></div>
+  </div>
+
+
+  <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+       MENU
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+  <section id="menu" class="py-24 px-[5%] bg-k-dark">
+    <div class="max-w-[1280px] mx-auto">
+
+      <div class="text-center mb-14">
+        <span class="reveal font-caps text-[0.6rem] tracking-widest2 uppercase text-k-amber block mb-3">Kitchen &amp; Taps</span>
+        <h2 class="reveal d1 font-display font-semibold text-k-oak leading-none mb-3" style="font-size: clamp(2.2rem,4vw,3.2rem); letter-spacing:-0.03em;">
+          From the <em class="gold-text not-italic">Menu</em>
+        </h2>
+        <p class="reveal d2 text-k-muted font-light text-base max-w-md mx-auto leading-[1.8]">Sourced locally, updated daily. Honest Czech cooking with a modern edge.</p>
+      </div>
+
+      <!-- Menu Board -->
+      <div class="reveal inner-frame relative bg-k-choc border border-k-amber/12 shadow-deep p-5 sm:p-8 md:p-14">
+
+        <!-- Featured Dish -->
+        <div class="grid grid-cols-1 md:grid-cols-[45%_55%] mb-12 border border-k-amber/14 overflow-hidden relative">
+          <div class="min-h-[220px] md:min-h-[280px] bg-cover bg-center relative"
+               style="background-image: url('assets/images/menu-bg.webp');">
+            <div class="absolute inset-0 bg-gradient-to-r from-transparent to-k-choc/60 mix-blend-multiply"></div>
+          </div>
+          <span class="absolute top-4 right-0 font-caps text-[0.56rem] tracking-widest2 uppercase bg-gold text-k-dark px-4 py-2 shadow-deep">★ Patron Favourite</span>
+          <div class="bg-k-dark p-8 md:p-10 flex flex-col justify-center">
+            <h3 class="font-display text-2xl md:text-3xl text-k-oak mb-2 leading-tight" style="letter-spacing:-0.02em;">Fried Halloumi</h3>
+            <span class="font-caps text-[0.78rem] tracking-widest2 text-k-amber mb-4">245 CZK</span>
+            <p class="text-k-muted text-sm font-light leading-[1.7]">The dish everyone is talking about. Thick sliced, perfectly melty on the inside with a golden crispy crust. Served on a dark wood board with fresh seasonal salad and our house-made dip.</p>
+          </div>
+        </div>
+
+        <!-- Category Tabs -->
+        <div class="flex border-b border-k-amber/12 mb-10 flex-wrap gap-0" id="menu-tabs">
+          <button data-filter="all"      class="menu-tab active font-caps text-[0.6rem] tracking-wider uppercase px-5 py-3 text-k-amber border-b-2 border-k-amber transition-colors duration-200 focus-visible:outline-none focus-visible:bg-k-amber/8">All</button>
+          <button data-filter="starters" class="menu-tab font-caps text-[0.6rem] tracking-wider uppercase px-5 py-3 text-k-muted border-b-2 border-transparent hover:text-k-amber hover:border-k-amber/40 transition-colors duration-200 focus-visible:outline-none">Starters</button>
+          <button data-filter="mains"    class="menu-tab font-caps text-[0.6rem] tracking-wider uppercase px-5 py-3 text-k-muted border-b-2 border-transparent hover:text-k-amber hover:border-k-amber/40 transition-colors duration-200 focus-visible:outline-none">Mains</button>
+          <button data-filter="taps"     class="menu-tab font-caps text-[0.6rem] tracking-wider uppercase px-5 py-3 text-k-muted border-b-2 border-transparent hover:text-k-amber hover:border-k-amber/40 transition-colors duration-200 focus-visible:outline-none">On Tap</button>
+          <button data-filter="desserts" class="menu-tab font-caps text-[0.6rem] tracking-wider uppercase px-5 py-3 text-k-muted border-b-2 border-transparent hover:text-k-amber hover:border-k-amber/40 transition-colors duration-200 focus-visible:outline-none">Desserts</button>
+        </div>
+
+        <!-- Items Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-14" id="menu-grid">
+
+          <!-- Col 1 -->
+          <div>
+            <div class="menu-row border-b border-k-amber/8 py-4 flex justify-between items-baseline gap-4 hover:border-k-amber/25 cursor-default" data-cat="starters">
+              <div>
+                <span class="font-display text-[1.15rem] text-k-oak block mb-1">Beef Carpaccio</span>
+                <span class="text-k-muted text-xs font-light">Parmesan shavings, capers, olive oil, toasted baguette</span>
+              </div>
+              <span class="font-caps text-[0.75rem] tracking-wider text-k-amber flex-shrink-0">210 CZK</span>
+            </div>
+            <div class="menu-row border-b border-k-amber/8 py-4 flex justify-between items-baseline gap-4 hover:border-k-amber/25 cursor-default" data-cat="starters">
+              <div>
+                <span class="font-display text-[1.15rem] text-k-oak block mb-1">Sourdough & Cultured Butter</span>
+                <span class="text-k-muted text-xs font-light">House baked daily, smoked salt, crispy herbs</span>
+              </div>
+              <span class="font-caps text-[0.75rem] tracking-wider text-k-amber flex-shrink-0">95 CZK</span>
+            </div>
+            <div class="menu-row border-b border-k-amber/8 py-4 flex justify-between items-baseline gap-4 hover:border-k-amber/25 cursor-default" data-cat="mains">
+              <div>
+                <span class="font-display text-[1.15rem] text-k-oak block mb-1">Traditional Czech Goulash</span>
+                <span class="text-k-muted text-xs font-light">Slow-cooked beef, rich dark gravy, bread dumplings</span>
+              </div>
+              <span class="font-caps text-[0.75rem] tracking-wider text-k-amber flex-shrink-0">265 CZK</span>
+            </div>
+            <div class="menu-row border-b border-k-amber/8 py-4 flex justify-between items-baseline gap-4 hover:border-k-amber/25 cursor-default" data-cat="taps">
+              <div>
+                <span class="font-display text-[1.15rem] text-k-oak block mb-1">Pilsner Urquell (Tank)</span>
+                <span class="text-k-muted text-xs font-light">Fresh from the copper tank, perfect thick head</span>
+              </div>
+              <span class="font-caps text-[0.75rem] tracking-wider text-k-amber flex-shrink-0">65 CZK</span>
+            </div>
+            <div class="menu-row border-b border-k-amber/8 py-4 flex justify-between items-baseline gap-4 hover:border-k-amber/25 cursor-default" data-cat="desserts">
+              <div>
+                <span class="font-display text-[1.15rem] text-k-oak block mb-1">Warm Chocolate Fondant</span>
+                <span class="text-k-muted text-xs font-light">Liquid dark chocolate core, vanilla bean ice cream</span>
+              </div>
+              <span class="font-caps text-[0.75rem] tracking-wider text-k-amber flex-shrink-0">145 CZK</span>
+            </div>
+          </div>
+
+          <!-- Col 2 -->
+          <div>
+            <div class="menu-row border-b border-k-amber/8 py-4 flex justify-between items-baseline gap-4 hover:border-k-amber/25 cursor-default" data-cat="starters">
+              <div>
+                <span class="font-display text-[1.15rem] text-k-oak block mb-1">Pumpkin Cream Soup</span>
+                <span class="text-k-muted text-xs font-light">Toasted pumpkin seeds, crème fraîche, rye croutons</span>
+              </div>
+              <span class="font-caps text-[0.75rem] tracking-wider text-k-amber flex-shrink-0">145 CZK</span>
+            </div>
+            <div class="menu-row border-b border-k-amber/8 py-4 flex justify-between items-baseline gap-4 hover:border-k-amber/25 cursor-default" data-cat="mains">
+              <div>
+                <span class="font-display text-[1.15rem] text-k-oak block mb-1">Kravín Signature Burger</span>
+                <span class="text-k-muted text-xs font-light">Aged beef patty, cheddar, caramelized onion, fries</span>
+              </div>
+              <span class="font-caps text-[0.75rem] tracking-wider text-k-amber flex-shrink-0">289 CZK</span>
+            </div>
+            <div class="menu-row border-b border-k-amber/8 py-4 flex justify-between items-baseline gap-4 hover:border-k-amber/25 cursor-default" data-cat="mains">
+              <div>
+                <span class="font-display text-[1.15rem] text-k-oak block mb-1">Pan-Seared Bohemian Trout</span>
+                <span class="text-k-muted text-xs font-light">Lemon butter, seasonal vegetables, new potatoes</span>
+              </div>
+              <span class="font-caps text-[0.75rem] tracking-wider text-k-amber flex-shrink-0">310 CZK</span>
+            </div>
+            <div class="menu-row border-b border-k-amber/8 py-4 flex justify-between items-baseline gap-4 hover:border-k-amber/25 cursor-default" data-cat="taps">
+              <div>
+                <span class="font-display text-[1.15rem] text-k-oak block mb-1">Kozel Dark (Draft)</span>
+                <span class="text-k-muted text-xs font-light">Velvety dark lager, caramel and roasted malt</span>
+              </div>
+              <span class="font-caps text-[0.75rem] tracking-wider text-k-amber flex-shrink-0">68 CZK</span>
+            </div>
+            <div class="menu-row border-b border-k-amber/8 py-4 flex justify-between items-baseline gap-4 hover:border-k-amber/25 cursor-default" data-cat="desserts">
+              <div>
+                <span class="font-display text-[1.15rem] text-k-oak block mb-1">Tvarohový Koláč</span>
+                <span class="text-k-muted text-xs font-light">Traditional Czech cottage cheese pastry, poppy seed</span>
+              </div>
+              <span class="font-caps text-[0.75rem] tracking-wider text-k-amber flex-shrink-0">115 CZK</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Full Menu CTA -->
+        <div class="mt-12 pt-10 border-t border-k-amber/10 text-center">
+          <button onclick="openModal()"
+                  class="font-caps text-[0.65rem] tracking-widest2 uppercase px-8 py-3.5
+                         border border-k-oak/25 text-k-oak
+                         hover:border-k-amber hover:text-k-al hover:bg-k-amber/8
+                         active:scale-95
+                         focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-k-amber
+                         transition-[border-color,color,background,transform] duration-300">
+            📜 View Full Menu
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+       GALLERY
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+  <section id="gallery" class="py-24 px-[5%] bg-[#0E0805]">
+    <div class="max-w-[1280px] mx-auto">
+
+      <div class="mb-12">
+        <span class="reveal font-caps text-[0.6rem] tracking-widest2 uppercase text-k-amber block mb-3">The Atmosphere</span>
+        <h2 class="reveal d1 font-display font-semibold text-k-oak leading-none" style="font-size: clamp(2.2rem,4vw,3.2rem); letter-spacing:-0.03em;">
+          Vinohrady <em class="gold-text not-italic">Tapestry</em>
+        </h2>
+      </div>
+
+      <div class="reveal grid grid-cols-1 md:grid-cols-2 gap-3">
+
+        <!-- 1 -->
+        <div class="gallery-wrap relative overflow-hidden border border-k-amber/8 aspect-video md:aspect-[4/3] group cursor-pointer">
+          <img src="assets/images/dish-1.webp" width="800" height="533" loading="lazy"
+               alt="Kravin interior"
+               class="gallery-img w-full h-full object-cover brightness-75 contrast-110"
+               style="filter: brightness(0.75) contrast(1.1) sepia(0.1);">
+          <div class="absolute inset-0 bg-gradient-to-t from-k-dark/60 via-transparent to-transparent"></div>
+          <div class="gallery-caption absolute bottom-0 left-0 right-0 px-6 py-5 opacity-0 translate-y-2">
+            <span class="font-display italic text-lg text-k-oak">Your Corner Awaits</span>
+          </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="gallery-wrap relative overflow-hidden border border-k-amber/8 aspect-video md:aspect-[4/3] group cursor-pointer">
+          <img src="assets/images/gallery-food-1.webp" loading="lazy"
+               alt="Elegant beef dish"
+               class="gallery-img w-full h-full object-cover"
+               style="filter: brightness(0.78) contrast(1.12) sepia(0.08);">
+          <div class="absolute inset-0 bg-gradient-to-t from-k-dark/70 via-transparent to-transparent"></div>
+          <div class="gallery-caption absolute bottom-0 left-0 right-0 px-6 py-5 opacity-0 translate-y-2">
+            <span class="font-display italic text-lg text-k-oak">Crafted with Precision</span>
+          </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="gallery-wrap relative overflow-hidden border border-k-amber/8 aspect-video md:aspect-[4/3] group cursor-pointer">
+          <img src="assets/images/dish-2.webp" width="800" height="532" loading="lazy"
+               alt="Bartender craft"
+               class="gallery-img w-full h-full object-cover"
+               style="filter: brightness(0.75) contrast(1.1) sepia(0.1);">
+          <div class="absolute inset-0 bg-gradient-to-t from-k-dark/60 via-transparent to-transparent"></div>
+          <div class="gallery-caption absolute bottom-0 left-0 right-0 px-6 py-5 opacity-0 translate-y-2">
+            <span class="font-display italic text-lg text-k-oak">Masters of the Tap</span>
+          </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="gallery-wrap relative overflow-hidden border border-k-amber/8 aspect-video md:aspect-[4/3] group cursor-pointer">
+          <img src="assets/images/gallery-food-2.webp" loading="lazy"
+               alt="Fine dining plating"
+               class="gallery-img w-full h-full object-cover"
+               style="filter: brightness(0.78) contrast(1.12) sepia(0.08);">
+          <div class="absolute inset-0 bg-gradient-to-t from-k-dark/70 via-transparent to-transparent"></div>
+          <div class="gallery-caption absolute bottom-0 left-0 right-0 px-6 py-5 opacity-0 translate-y-2">
+            <span class="font-display italic text-lg text-k-oak">A Feast for the Senses</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+       GOOGLE REVIEWS
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+  <section id="reviews" class="py-20 px-[5%] bg-k-dark">
+    <div class="max-w-[1280px] mx-auto">
+
+      <!-- Heading + aggregate -->
+      <div class="reveal flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12">
+        <div>
+          <span class="font-caps text-[0.6rem] tracking-widest2 uppercase text-k-amber block mb-3" data-i18n="reviews_label">Guest Reviews</span>
+          <h2 class="font-display font-semibold text-k-oak leading-none" style="font-size:clamp(2.2rem,4vw,3.2rem);letter-spacing:-0.03em;">
+            <span data-i18n="reviews_heading_1">Loved by</span> <em class="gold-text not-italic"><span data-i18n="reviews_heading_2">Vinohrady</span></em>
+          </h2>
+        </div>
+        <!-- Google aggregate score -->
+        <div class="flex flex-wrap items-center gap-4 border border-k-amber/15 px-5 sm:px-6 py-4 bg-k-choc/60">
+          <svg width="28" height="28" viewBox="0 0 48 48" fill="none" class="shrink-0">
+            <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.22l6.85-6.86C35.9 2.38 30.27 0 24 0 14.62 0 6.51 5.33 2.46 13.16l7.95 6.18C12.38 13.3 17.72 9.5 24 9.5z"/>
+            <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+            <path fill="#FBBC05" d="M10.53 28.59c-.48-1.37-.76-2.83-.76-4.59s.27-3.22.76-4.59l-7.95-6.18C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.58 10.77l7.95-6.18z"/>
+            <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.95 6.18C6.51 42.67 14.62 48 24 48z"/>
+          </svg>
+          <div>
+            <div class="flex items-center gap-1.5 mb-0.5">
+              <span class="font-display font-semibold text-2xl text-k-al leading-none" id="g-rating">4.7</span>
+              <span class="review-stars">★★★★★</span>
+            </div>
+            <span class="font-caps text-[0.52rem] tracking-wider text-k-dim uppercase">
+              <span id="g-count">312</span> <span data-i18n="reviews_on_google">reviews on Google</span>
+            </span>
+          </div>
+          <a href="https://g.page/r/YOUR_PLACE_ID/review" target="_blank" rel="noopener"
+             class="ml-4 font-caps text-[0.58rem] tracking-widest2 uppercase px-4 py-2.5
+                    border border-k-amber/30 text-k-amber
+                    hover:bg-k-amber/10 hover:border-k-amber
+                    transition-[border-color,background] duration-200"
+             data-i18n="reviews_write">Write a Review</a>
+        </div>
+      </div>
+
+      <!-- Review cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5" id="reviews-grid">
+
+        <div class="review-card reveal">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-9 h-9 rounded-full bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center text-white text-sm font-semibold flex-shrink-0">M</div>
+            <div>
+              <div class="font-display text-k-oak text-sm leading-tight">Martin K.</div>
+              <div class="review-stars">★★★★★</div>
+            </div>
+            <svg class="ml-auto" width="18" height="18" viewBox="0 0 48 48" fill="none" style="opacity:.55">
+              <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.22l6.85-6.86C35.9 2.38 30.27 0 24 0 14.62 0 6.51 5.33 2.46 13.16l7.95 6.18C12.38 13.3 17.72 9.5 24 9.5z"/>
+              <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+              <path fill="#FBBC05" d="M10.53 28.59c-.48-1.37-.76-2.83-.76-4.59s.27-3.22.76-4.59l-7.95-6.18C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.58 10.77l7.95-6.18z"/>
+              <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.95 6.18C6.51 42.67 14.62 48 24 48z"/>
+            </svg>
+          </div>
+          <p class="font-display italic text-k-muted text-sm leading-[1.75]">"Nejlepší guláš v Praze, to musím říct upřímně. Atmosféra skvělá, obsluha milá a pivo přesně jak má být. Vrátím se určitě."</p>
+          <div class="mt-3 font-caps text-[0.5rem] tracking-wider text-k-dim">3 weeks ago</div>
+        </div>
+
+        <div class="review-card reveal d1">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-9 h-9 rounded-full bg-gradient-to-br from-emerald-400 to-emerald-600 flex items-center justify-center text-white text-sm font-semibold flex-shrink-0">S</div>
+            <div>
+              <div class="font-display text-k-oak text-sm leading-tight">Sophie W.</div>
+              <div class="review-stars">★★★★★</div>
+            </div>
+            <svg class="ml-auto" width="18" height="18" viewBox="0 0 48 48" fill="none" style="opacity:.55">
+              <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.22l6.85-6.86C35.9 2.38 30.27 0 24 0 14.62 0 6.51 5.33 2.46 13.16l7.95 6.18C12.38 13.3 17.72 9.5 24 9.5z"/>
+              <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+              <path fill="#FBBC05" d="M10.53 28.59c-.48-1.37-.76-2.83-.76-4.59s.27-3.22.76-4.59l-7.95-6.18C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.58 10.77l7.95-6.18z"/>
+              <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.95 6.18C6.51 42.67 14.62 48 24 48z"/>
+            </svg>
+          </div>
+          <p class="font-display italic text-k-muted text-sm leading-[1.75]">"Visited after the Christmas market and it was perfect. A huge place but it never feels too loud. The fried halloumi was extraordinary."</p>
+          <div class="mt-3 font-caps text-[0.5rem] tracking-wider text-k-dim">1 month ago</div>
+        </div>
+
+        <div class="review-card reveal d2">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-9 h-9 rounded-full bg-gradient-to-br from-orange-400 to-orange-600 flex items-center justify-center text-white text-sm font-semibold flex-shrink-0">P</div>
+            <div>
+              <div class="font-display text-k-oak text-sm leading-tight">Pavel R.</div>
+              <div class="review-stars">★★★★★</div>
+            </div>
+            <svg class="ml-auto" width="18" height="18" viewBox="0 0 48 48" fill="none" style="opacity:.55">
+              <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.22l6.85-6.86C35.9 2.38 30.27 0 24 0 14.62 0 6.51 5.33 2.46 13.16l7.95 6.18C12.38 13.3 17.72 9.5 24 9.5z"/>
+              <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+              <path fill="#FBBC05" d="M10.53 28.59c-.48-1.37-.76-2.83-.76-4.59s.27-3.22.76-4.59l-7.95-6.18C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.58 10.77l7.95-6.18z"/>
+              <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.95 6.18C6.51 42.67 14.62 48 24 48z"/>
+            </svg>
+          </div>
+          <p class="font-display italic text-k-muted text-sm leading-[1.75]">"Tank Pilsner z Kravína je top v celém okolí Náměstí Míru. Příjemné prostředí, rychlá obsluha. Doporučuji každému."</p>
+          <div class="mt-3 font-caps text-[0.5rem] tracking-wider text-k-dim">2 months ago</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Divider -->
+  <div class="py-1 px-[5%]">
+    <div class="divider-ornament"><span class="text-k-amber text-sm">◆</span></div>
+  </div>
+
+
+  <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+       RESERVATIONS
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+  <section id="reservations" class="py-24 px-[5%] border-y border-k-amber/10 relative"
+           style="background: linear-gradient(rgba(16,10,6,0.88), rgba(16,10,6,0.94)),
+                  url('assets/images/reservations-bg.webp') center/cover fixed;">
+
+    <div class="max-w-[640px] mx-auto">
+      <div class="reveal bracket-card inner-frame relative bg-k-choc/75 border border-k-amber/20 shadow-deep"
+           style="backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);">
+
+        <div class="text-center pt-10 px-5 sm:px-10 md:px-14 mb-8">
+          <span class="font-caps text-[0.6rem] tracking-widest2 uppercase text-k-amber block mb-3" data-i18n="res_label">Reserve</span>
+          <h2 class="font-display font-semibold text-k-oak leading-none mb-3" style="font-size: clamp(2rem,4vw,2.8rem); letter-spacing:-0.03em;">
+            Pull Up <em class="gold-text not-italic">a Stool</em>
+          </h2>
+          <p class="font-display italic text-k-muted text-base" data-i18n="res_sub">Secure your spot in the warmth.</p>
+        </div>
+
+        <!-- Booking tabs -->
+        <div class="flex px-5 sm:px-10 md:px-14 mb-0 gap-0">
+          <button class="book-tab-btn active" onclick="switchBookTab('reservio')" data-i18n="res_tab_instant">⚡ Book Instantly</button>
+          <button class="book-tab-btn" onclick="switchBookTab('thefork')" data-i18n="res_tab_thefork">🍴 TheFork</button>
+          <button class="book-tab-btn" onclick="switchBookTab('custom')" data-i18n="res_tab_custom">✍ Custom Request</button>
+        </div>
+
+        <!-- Tab: Reservio -->
+        <div class="book-tab-panel active px-5 sm:px-10 md:px-14 py-8" id="tab-reservio">
+          <div class="border border-k-amber/15 p-5 sm:p-8 text-center space-y-5" style="background:rgba(0,0,0,0.25);">
+            <div class="font-caps text-[0.58rem] tracking-widest2 uppercase text-k-amber">Powered by Reservio</div>
+            <p class="font-display italic text-k-muted text-sm leading-[1.7]" data-i18n="res_reservio_desc">Choose your date, time, and party size directly in our live booking calendar. Instant confirmation by email & SMS.</p>
+            <!-- Reservio widget embed — replace data-key with your Reservio business ID -->
+            <div class="reservio-widget-placeholder border border-k-amber/10 p-6 text-center"
+                 style="background:rgba(0,0,0,0.3);"
+                 id="reservio-placeholder">
+              <p class="font-caps text-[0.55rem] tracking-wider text-k-dim mb-4">LIVE BOOKING CALENDAR</p>
+              <!-- Real Reservio embed: uncomment and add your business key:
+              <script async src="https://app.reservio.com/embed/embed.js"></script>
+              <div data-reservio-widget data-lang="cs" data-key="YOUR_RESERVIO_KEY"></div>
+              -->
+              <div class="grid grid-cols-7 gap-1 mb-5" id="mini-cal"></div>
+              <div class="flex justify-center gap-2 flex-wrap mb-5" id="mini-times"></div>
+              <button onclick="reservioConfirm()"
+                      class="w-full font-caps text-[0.65rem] tracking-widest2 uppercase py-3.5
+                             bg-gold text-k-dark font-semibold
+                             hover:bg-gold-h hover:shadow-amber-md
+                             active:scale-[0.98]
+                             focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-k-amber
+                             transition-[filter,box-shadow,transform] duration-300"
+                      data-i18n="res_confirm_book">Confirm Booking</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab: TheFork -->
+        <div class="book-tab-panel px-5 sm:px-10 md:px-14 py-8" id="tab-thefork">
+          <div class="border border-k-amber/15 p-5 sm:p-8 space-y-5" style="background:rgba(0,0,0,0.25);">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-10 h-10 rounded-full bg-[#00956A] flex items-center justify-center flex-shrink-0">
+                <span class="text-white font-bold text-base">f</span>
+              </div>
+              <div>
+                <div class="font-display text-k-oak text-base">TheFork</div>
+                <div class="font-caps text-[0.52rem] tracking-wider text-k-dim">Europe's #1 restaurant booking platform</div>
+              </div>
+            </div>
+            <p class="font-display italic text-k-muted text-sm leading-[1.7]" data-i18n="res_thefork_desc">Book via TheFork and earn YUMS — loyalty points you can redeem for dining discounts at thousands of restaurants.</p>
+            <a href="https://www.thefork.com/restaurant/kravín-r788340" target="_blank" rel="noopener"
+               class="flex items-center justify-center gap-2 w-full font-caps text-[0.65rem] tracking-widest2 uppercase py-3.5
+                      bg-[#00956A] text-white
+                      hover:bg-[#007a57]
+                      active:scale-[0.98]
+                      transition-[background,transform] duration-200"
+               data-i18n="res_thefork_btn">Book on TheFork</a>
+            <p class="font-caps text-[0.5rem] tracking-wider text-k-dim text-center">Instant confirmation · Free cancellation up to 24h</p>
+          </div>
+        </div>
+
+        <!-- Tab: Custom form -->
+        <div class="book-tab-panel px-5 sm:px-10 md:px-14 py-8" id="tab-custom">
+        <form id="res-form" onsubmit="handleReservation(event)" class="space-y-5">
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label class="font-caps text-[0.55rem] tracking-widest2 uppercase text-k-amber block mb-2" for="res-name">Your Name</label>
+              <input id="res-name" type="text" placeholder="Václav Novák" required
+                     class="w-full bg-black/30 border border-k-amber/20 text-k-oak font-body text-sm px-4 py-3.5
+                            placeholder:text-k-dim/50
+                            focus:border-k-amber/50 focus:bg-black/45
+                            focus-visible:outline-none
+                            transition-[border-color,background] duration-300">
+            </div>
+            <div>
+              <label class="font-caps text-[0.55rem] tracking-widest2 uppercase text-k-amber block mb-2" for="res-phone">Phone</label>
+              <input id="res-phone" type="tel" placeholder="+420 ···" required
+                     class="w-full bg-black/30 border border-k-amber/20 text-k-oak font-body text-sm px-4 py-3.5
+                            placeholder:text-k-dim/50
+                            focus:border-k-amber/50 focus:bg-black/45
+                            focus-visible:outline-none
+                            transition-[border-color,background] duration-300">
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label class="font-caps text-[0.55rem] tracking-widest2 uppercase text-k-amber block mb-2" for="res-datetime">Date &amp; Time</label>
+              <input id="res-datetime" type="datetime-local" required
+                     class="w-full bg-black/30 border border-k-amber/20 text-k-oak font-body text-sm px-4 py-3.5
+                            focus:border-k-amber/50 focus:bg-black/45
+                            focus-visible:outline-none
+                            transition-[border-color,background] duration-300
+                            [color-scheme:dark]">
+            </div>
+            <div>
+              <label class="font-caps text-[0.55rem] tracking-widest2 uppercase text-k-amber block mb-2" for="res-party-size">Party Size</label>
+              <input id="res-party-size" type="number" placeholder="2 guests" min="1" max="20" required
+                     class="w-full bg-black/30 border border-k-amber/20 text-k-oak font-body text-sm px-4 py-3.5
+                            placeholder:text-k-dim/50
+                            focus:border-k-amber/50 focus:bg-black/45
+                            focus-visible:outline-none
+                            transition-[border-color,background] duration-300">
+            </div>
+          </div>
+
+          <div>
+            <label class="font-caps text-[0.55rem] tracking-widest2 uppercase text-k-amber block mb-2" for="res-notes">Special Requests</label>
+            <textarea id="res-notes" rows="3" placeholder="Anniversaries, dietary needs, seating preference…"
+                      class="w-full bg-black/30 border border-k-amber/20 text-k-oak font-body text-sm px-4 py-3.5 resize-none
+                             placeholder:text-k-dim/50
+                             focus:border-k-amber/50 focus:bg-black/45
+                             focus-visible:outline-none
+                             transition-[border-color,background] duration-300"></textarea>
+          </div>
+
+          <button type="submit" id="submit-btn"
+                  class="cta-pulse w-full font-caps text-[0.7rem] tracking-widest2 uppercase py-4
+                         bg-gold text-k-dark font-semibold
+                         hover:bg-gold-h hover:shadow-amber-md
+                         active:scale-[0.98]
+                         focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-k-amber
+                         transition-[filter,box-shadow,transform] duration-300 ease-smooth">
+            Confirm Reservation
+          </button>
+        </form>
+        </div><!-- /tab-custom -->
+
+      </div><!-- /reservation card -->
+    </div>
+  </section>
+
+
+  <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+       GOOGLE MAPS
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+  <section id="location" class="bg-[#0D0804]">
+    <div class="max-w-[1280px] mx-auto px-[5%] pt-16 pb-0">
+      <div class="reveal flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-6">
+        <div>
+          <span class="font-caps text-[0.6rem] tracking-widest2 uppercase text-k-amber block mb-2" data-i18n="map_label">Find Us</span>
+          <h2 class="font-display font-semibold text-k-oak" style="font-size:clamp(1.8rem,3vw,2.6rem);letter-spacing:-0.03em;" data-i18n="map_heading">Vinohrady, Praha 2</h2>
+        </div>
+      </div>
+    </div>
+    <div class="reveal">
+      <iframe
+        class="map-frame w-full block"
+        style="height:420px;border:0;"
+        loading="lazy"
+        allowfullscreen
+        referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2561.8571384!2d14.43319!3d50.07546!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470b94ef7b0d15cd%3A0x12d6a58d73c0b040!2sN%C3%A1m%C4%9Bst%C3%AD+M%C3%ADru%2C+120+00+Praha+2!5e0!3m2!1sen!2scz!4v1718000000000">
+      </iframe>
+    </div>
+  </section>
+  </main>
+
+  <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+       FOOTER
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+  <footer class="bg-[#0D0804] border-t border-k-amber/10 pt-16 pb-10 px-[5%]">
+    <div class="max-w-[1280px] mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+
+      <!-- Brand -->
+      <div>
+        <img src="assets/images/kravin-logo.svg" alt="KRAVIN" class="h-12 w-auto mb-5" style="filter:brightness(0.9);">
+        <p class="font-display italic font-light text-k-muted text-[0.9rem] leading-[1.7] max-w-[240px] mb-4">
+          "A huge place but it never feels too loud. The perfect spot after the Christmas markets."
+        </p>
+        <p class="font-caps text-[0.55rem] tracking-wider text-k-dim">— Tripadvisor Reviewer ★★★★★</p>
+      </div>
+
+      <!-- Nav -->
+      <div>
+        <p class="font-caps text-[0.58rem] tracking-widest2 uppercase text-k-amber mb-5">Navigate</p>
+        <ul class="space-y-3">
+          <li><a href="#home"         class="text-k-muted text-sm font-light hover:text-k-al transition-colors duration-200 focus-visible:outline-none focus-visible:text-k-amber">Home</a></li>
+          <li><a href="#story"        class="text-k-muted text-sm font-light hover:text-k-al transition-colors duration-200 focus-visible:outline-none focus-visible:text-k-amber">Our Story</a></li>
+          <li><a href="#menu"         class="text-k-muted text-sm font-light hover:text-k-al transition-colors duration-200 focus-visible:outline-none focus-visible:text-k-amber">Menu</a></li>
+          <li><a href="#gallery"      class="text-k-muted text-sm font-light hover:text-k-al transition-colors duration-200 focus-visible:outline-none focus-visible:text-k-amber">Gallery</a></li>
+          <li><a href="#reservations" class="text-k-muted text-sm font-light hover:text-k-al transition-colors duration-200 focus-visible:outline-none focus-visible:text-k-amber">Reserve</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <p class="font-caps text-[0.58rem] tracking-widest2 uppercase text-k-amber mb-5">Find Us</p>
+        <address class="not-italic text-k-muted text-sm font-light leading-[1.8]">
+          Vinohradská 1<br>
+          Praha 2 – Vinohrady<br>
+          120 00, Czech Republic
+        </address>
+        <div class="mt-4 space-y-1.5 text-sm font-light">
+          <a href="tel:123456789"           class="block text-k-muted hover:text-k-al transition-colors duration-200 focus-visible:outline-none">123 456 789</a>
+          <a href="mailto:info@kravin.cz"   class="block text-k-muted hover:text-k-al transition-colors duration-200 focus-visible:outline-none">info@kravin.cz</a>
+        </div>
+        <div class="mt-4 text-xs text-k-dim font-light leading-[1.8]">
+          Mon–Thu 11:00–01:00<br>
+          Fri–Sat 11:00–02:00<br>
+          Sunday 12:00–00:00
+        </div>
+      </div>
+    </div>
+
+    <div class="max-w-[1280px] mx-auto pt-8 border-t border-k-amber/8 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <p class="font-caps text-[0.55rem] tracking-wider text-k-dim/50 uppercase">&copy; 2026 Restaurace Kravín. All rights reserved.</p>
+      <p class="font-display italic text-k-dim/40 text-sm">Designed for the atmosphere.</p>
+    </div>
+  </footer>
+
+
+  <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+       FLOATING ACTION BUTTONS
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+  <div class="fab-wrap fixed bottom-7 right-6 z-[400] flex flex-col gap-3">
+    <!-- WhatsApp -->
+    <a href="https://wa.me/420123456789?text=Dobrý den, rád/a bych rezervoval/a stůl v Kravínu." target="_blank" rel="noopener"
+       class="fab fab-wa relative group" aria-label="WhatsApp">
+      <span class="fab-lbl" data-i18n="fab_wa">WhatsApp us</span>
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.570-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+        <path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.556 4.123 1.528 5.853L.057 23.4l5.701-1.495A11.942 11.942 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.891 0-3.659-.505-5.19-1.387l-.374-.22-3.381.887.903-3.296-.243-.382A9.942 9.942 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/>
+      </svg>
+    </a>
+    <!-- Phone -->
+    <a href="tel:+420123456789" class="fab fab-tel relative group" aria-label="Call us">
+      <span class="fab-lbl" data-i18n="fab_tel">123 456 789</span>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="#160C08">
+        <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+      </svg>
+    </a>
+  </div>
+
+
+  <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+       VOUCHER PURCHASE MODAL
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+  <div class="v-modal-ov" id="voucher-modal" onclick="vModalBg(event)">
+    <div class="v-modal-box">
+
+      <!-- Header -->
+      <div class="relative px-5 sm:px-8 pt-8 pb-6 border-b border-k-amber/12">
+        <button onclick="closeVoucher()" aria-label="Close voucher form"
+                class="absolute top-5 right-5 w-8 h-8 rounded-full border border-k-amber/25 text-k-muted text-sm
+                       hover:bg-k-amber hover:text-k-dark hover:border-transparent
+                       active:scale-90 transition-all duration-200 flex items-center justify-center">✕</button>
+        <span class="font-caps text-[0.55rem] tracking-widest2 uppercase text-k-amber block mb-2">🎁 Gift Voucher</span>
+        <h3 class="font-display font-semibold text-k-oak" style="font-size:1.7rem;letter-spacing:-0.03em;" data-i18n="v_title">Purchase a Voucher</h3>
+        <p class="font-display italic text-k-muted text-sm mt-1" data-i18n="v_sub">An evening at Kravín — beautifully wrapped.</p>
+      </div>
+
+      <div class="px-5 sm:px-8 py-6 space-y-6">
+
+        <!-- Amount -->
+        <div>
+          <label class="font-caps text-[0.55rem] tracking-widest2 uppercase text-k-amber block mb-3" data-i18n="v_amount">Select Amount</label>
+          <div class="flex gap-2">
+            <button class="v-amt-btn sel" onclick="selectAmt(this,500)">500 Kč</button>
+            <button class="v-amt-btn" onclick="selectAmt(this,1000)">1 000 Kč</button>
+            <button class="v-amt-btn" onclick="selectAmt(this,2000)">2 000 Kč</button>
+          </div>
+        </div>
+
+        <!-- Recipient -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="sm:col-span-2">
+            <label class="font-caps text-[0.52rem] tracking-widest2 uppercase text-k-amber block mb-2" data-i18n="v_recipient" for="v-recipient">Recipient's Name</label>
+            <input id="v-recipient" type="text" placeholder="Jana Nováková"
+                   oninput="vClearErr(this,'v-err-recipient')"
+                   class="w-full bg-black/30 border border-k-amber/20 text-k-oak font-body text-sm px-4 py-3
+                          placeholder:text-k-dim/50 focus:border-k-amber/50 focus:bg-black/45
+                          focus-visible:outline-none transition-[border-color,background] duration-300">
+            <span id="v-err-recipient" class="v-field-err-msg"></span>
+          </div>
+          <div>
+            <label class="font-caps text-[0.52rem] tracking-widest2 uppercase text-k-amber block mb-2" data-i18n="v_buyer_name" for="v-sender-name">Your Name</label>
+            <input id="v-sender-name" type="text" placeholder="Your name"
+                   oninput="vClearErr(this,'v-err-name')"
+                   class="w-full bg-black/30 border border-k-amber/20 text-k-oak font-body text-sm px-4 py-3
+                          placeholder:text-k-dim/50 focus:border-k-amber/50 focus:bg-black/45
+                          focus-visible:outline-none transition-[border-color,background] duration-300">
+            <span id="v-err-name" class="v-field-err-msg"></span>
+          </div>
+          <div>
+            <label class="font-caps text-[0.52rem] tracking-widest2 uppercase text-k-amber block mb-2" data-i18n="v_email" for="v-sender-email">Your Email</label>
+            <input id="v-sender-email" type="email" placeholder="you@email.com"
+                   oninput="vClearErr(this,'v-err-email')"
+                   class="w-full bg-black/30 border border-k-amber/20 text-k-oak font-body text-sm px-4 py-3
+                          placeholder:text-k-dim/50 focus:border-k-amber/50 focus:bg-black/45
+                          focus-visible:outline-none transition-[border-color,background] duration-300">
+            <span id="v-err-email" class="v-field-err-msg"></span>
+          </div>
+          <div class="sm:col-span-2">
+            <label class="font-caps text-[0.52rem] tracking-widest2 uppercase text-k-amber block mb-2" data-i18n="v_message" for="v-message">Personal Message (optional)</label>
+            <textarea id="v-message" rows="2" placeholder="Happy birthday! Enjoy a wonderful evening…"
+                      class="w-full bg-black/30 border border-k-amber/20 text-k-oak font-body text-sm px-4 py-3 resize-none
+                             placeholder:text-k-dim/50 focus:border-k-amber/50 focus:bg-black/45
+                             focus-visible:outline-none transition-[border-color,background] duration-300"></textarea>
+          </div>
+        </div>
+
+        <!-- Payment method -->
+        <div>
+          <label class="font-caps text-[0.55rem] tracking-widest2 uppercase text-k-amber block mb-3" data-i18n="v_payment">Payment Method</label>
+          <div class="flex flex-col sm:flex-row gap-2">
+            <button class="v-pay-opt sel" onclick="selectPay(this,'gopay')">
+              <div class="font-semibold text-xs mb-0.5">GoPay</div>
+              <div class="text-[0.65rem] opacity-60">Card / Apple Pay</div>
+            </button>
+            <button class="v-pay-opt" onclick="selectPay(this,'comgate')">
+              <div class="font-semibold text-xs mb-0.5">Comgate</div>
+              <div class="text-[0.65rem] opacity-60">Card / Bank</div>
+            </button>
+            <button class="v-pay-opt" onclick="selectPay(this,'bank')">
+              <div class="font-semibold text-xs mb-0.5">Bank Transfer</div>
+              <div class="text-[0.65rem] opacity-60">CZK / EUR</div>
+            </button>
+          </div>
+          <p class="font-caps text-[0.48rem] tracking-wider text-k-dim mt-2">🔒 Secure payment · PDF voucher sent to your email within 5 minutes</p>
+        </div>
+
+        <!-- Validation error banner -->
+        <div id="v-error-banner" role="alert">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" style="flex-shrink:0">
+            <circle cx="8" cy="8" r="7.5" stroke="#e07868" stroke-width="1"/>
+            <path d="M8 4.5v4M8 11h.01" stroke="#e07868" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <span id="v-error-banner-text">Please fill in all required fields before continuing.</span>
+        </div>
+
+        <!-- Submit -->
+        <button onclick="buyVoucher(this)"
+                class="w-full font-caps text-[0.68rem] tracking-widest2 uppercase py-4
+                       bg-gold text-k-dark font-semibold
+                       hover:bg-gold-h hover:shadow-amber-md
+                       active:scale-[0.98]
+                       focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-k-amber
+                       transition-[filter,box-shadow,transform] duration-300"
+                data-i18n="v_buy_btn">Buy Gift Voucher</button>
+
+        <p class="font-display italic text-k-dim text-xs text-center leading-[1.6]" data-i18n="v_note">Voucher valid 12 months · Redeemable for food, drinks, or a combination. Non-refundable after purchase.</p>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+       MENU MODAL
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+  <div id="menu-modal" class="modal-overlay fixed inset-0 z-[200] bg-k-dark/96 flex items-center justify-center opacity-0 pointer-events-none"
+       onclick="handleModalBg(event)">
+    <div class="modal-box relative w-[min(90vw,900px)] scale-95 translate-y-4">
+      <button onclick="closeModal()" aria-label="Close menu"
+              class="absolute -top-3 -right-3 w-8 h-8 rounded-full bg-k-bronze border border-k-amber text-k-oak text-sm flex items-center justify-center
+                     hover:bg-k-amber hover:text-k-dark
+                     active:scale-90
+                     focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-k-amber
+                     transition-[background,color,transform] duration-200 z-10">✕</button>
+
+      <div class="flex gap-2 mb-3 justify-center flex-wrap">
+        <button onclick="mZoom(0.3)"  class="font-caps text-[0.6rem] tracking-wider uppercase px-4 py-2 border border-k-amber/35 bg-k-dark/85 text-k-oak hover:bg-gold hover:text-k-dark hover:border-transparent active:scale-95 focus-visible:outline-none transition-[background,color,border-color,transform] duration-200">＋ Zoom In</button>
+        <button onclick="mZoom(-0.3)" class="font-caps text-[0.6rem] tracking-wider uppercase px-4 py-2 border border-k-amber/35 bg-k-dark/85 text-k-oak hover:bg-gold hover:text-k-dark hover:border-transparent active:scale-95 focus-visible:outline-none transition-[background,color,border-color,transform] duration-200">－ Zoom Out</button>
+        <button onclick="mReset()"    class="font-caps text-[0.6rem] tracking-wider uppercase px-4 py-2 border border-k-amber/35 bg-k-dark/85 text-k-oak hover:bg-gold hover:text-k-dark hover:border-transparent active:scale-95 focus-visible:outline-none transition-[background,color,border-color,transform] duration-200">↺ Reset</button>
+        <button onclick="mDownload()" class="font-caps text-[0.6rem] tracking-wider uppercase px-4 py-2 border border-k-amber/35 bg-k-dark/85 text-k-oak hover:bg-gold hover:text-k-dark hover:border-transparent active:scale-95 focus-visible:outline-none transition-[background,color,border-color,transform] duration-200">⬇ Download</button>
+      </div>
+
+      <div id="modal-wrap" class="border-2 border-k-amber/30 overflow-hidden cursor-grab max-h-[82vh] flex items-center justify-center bg-k-dark">
+        <img src="assets/images/menu.webp" id="modal-img" alt="KRAVIN Full Menu"
+             class="block w-full pointer-events-none select-none" style="transform-origin:center;">
+      </div>
+      <p class="text-center mt-3 font-caps text-[0.6rem] tracking-wider text-k-muted">Scroll to zoom · Drag to pan · Double-click to reset</p>
+    </div>
+  </div>
+
+
+  <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+       SCRIPTS
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>
